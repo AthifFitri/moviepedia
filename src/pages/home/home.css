@@ -1,0 +1,86 @@
+/*poster dalam carousel*/
+.posterImage{
+    height: 460px;
+}
+
+.posterImage > img {
+    margin: auto;
+    display: block;
+    width: 100%;
+}
+
+.posterImage__overlay {
+    position: absolute;
+    padding: 5rem;
+    bottom: 0px;
+    height: 70%;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    justify-content: flex-end;
+    align-items: flex-start;
+    background-image: linear-gradient(rgb(0,0,0,0), rgb(0,0,0,1));
+    opacity: 1;
+    transition: opacity .3s;
+}   
+
+.posterImage__overlay:hover {
+    opacity: 1;
+}
+
+/* dekat bahagian title dekat carousel */
+.posterImage__title {
+    font-weight: 900;
+    font-size: 2.5rem;
+    margin-bottom: 0.4rem;
+    text-align: left;
+}
+
+/* dekat tarikh dengan star */
+.posterImage__runtime {
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+}
+
+.posterImage__rating {
+    margin-left: 3rem;
+}
+
+.posterImage__description {
+    font-style: italic;
+    font-size: 0.9rem;
+    margin-bottom: 0.25rem;
+    display: flex;
+    text-align: left;
+    width: 50%;
+}
+
+.searchContainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+  }
+  
+  .searchContainer input {
+    padding: 10px;
+    border: none;
+    border-radius: 5px 0 0 5px;
+    font-size: 16px;
+    width: 300px;
+  }
+  
+  .searchContainer button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 0 5px 5px 0;
+    background-color: plum;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  
+  .searchContainer button:hover {
+    background-color: #c51162;
+  }
+  
